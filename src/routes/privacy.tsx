@@ -75,6 +75,13 @@ function PrivacyPolicy() {
 
       <LegalSection title="What we don&rsquo;t do">
         <p>We do not sell your information to third parties.</p>
+        <p>
+          No mobile information will be shared with third parties or affiliates for marketing
+          or promotional purposes. Information sharing with subcontractors in support services,
+          such as customer service, is permitted. All other use case categories exclude text
+          messaging originator opt-in data and consent; this information will not be shared
+          with any third parties.
+        </p>
       </LegalSection>
 
       <LegalSection title="Data retention &amp; deletion">
