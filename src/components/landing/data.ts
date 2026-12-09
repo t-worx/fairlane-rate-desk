@@ -2,13 +2,20 @@ import type { LucideIcon } from "lucide-react";
 
 export const CARRIERS_A_PLUS_PLUS = ["MassMutual Ascend", "Reliance Standard"];
 export const CARRIERS_A_PLUS = ["Allianz", "Athene", "North American", "National Life"];
-export const CARRIERS_A_RANGE = [
+export const CARRIERS_A = [
   "American Equity",
   "Fidelity & Guaranty",
   "Oxford Life",
+  "American National",
   "Sagicor",
+  "Royal Neighbors",
+];
+
+export const CARRIERS_A_MINUS = [
   "Clear Spring Life",
-  "Aspida",
+  "Aspida Life",
+  "Knighthead Life",
+  "Guaranty Income",
   "Talcott",
 ];
 

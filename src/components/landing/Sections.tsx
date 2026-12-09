@@ -11,7 +11,13 @@ import {
   Landmark,
 } from "lucide-react";
 import { Logo, SectionHeading, BentoCard } from "./primitives";
-import { CARRIERS_A_PLUS_PLUS, CARRIERS_A_PLUS, CARRIERS_A_RANGE, CONTRACT_ITEMS } from "./data";
+import {
+  CARRIERS_A_PLUS_PLUS,
+  CARRIERS_A_PLUS,
+  CARRIERS_A,
+  CARRIERS_A_MINUS,
+  CONTRACT_ITEMS,
+} from "./data";
 
 /* ---------- Announce bar ---------- */
 export function AnnounceBar() {
@@ -250,10 +256,11 @@ export function CarrierRatings() {
           title="Carriers you can actually place"
           sub="The ratings behind the rates Fairlane represents."
         />
-        <div className="mt-10 grid gap-4 lg:grid-cols-3">
+        <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
           <RatingBlock grade="A++" label="Superior" carriers={CARRIERS_A_PLUS_PLUS} tone="top" />
           <RatingBlock grade="A+" label="Superior" carriers={CARRIERS_A_PLUS} />
-          <RatingBlock grade="A−" label="Excellent" carriers={CARRIERS_A_RANGE} />
+          <RatingBlock grade="A" label="Excellent" carriers={CARRIERS_A} />
+          <RatingBlock grade="A−" label="Excellent" carriers={CARRIERS_A_MINUS} />
         </div>
         <p className="mt-8 text-[12px] leading-relaxed text-muted-foreground">
           Ratings are AM Best financial strength ratings of the issuing carriers, shown for
