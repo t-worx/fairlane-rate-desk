@@ -294,9 +294,9 @@ export function CarrierRatings() {
           <RatingBlock grade="A−" label="Excellent" carriers={CARRIERS_A_MINUS} />
         </div>
         <p className="mt-8 text-[12px] leading-relaxed text-muted-foreground">
-          Ratings are AM Best financial strength ratings of the issuing carriers, shown for
-          reference. Ratings are subject to change. Neither Fairlane Financial Corporation nor this
-          page is a carrier or underwriter.
+          Showing carriers with products currently approved in your state. Ratings are AM Best
+          financial strength ratings of the issuing carriers, shown for reference and subject to
+          change. Neither Fairlane Financial Corporation nor this page is a carrier or underwriter.
         </p>
       </div>
     </section>
