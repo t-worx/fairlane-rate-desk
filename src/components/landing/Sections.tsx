@@ -208,7 +208,9 @@ export function BenefitsGrid() {
         center
         kicker="Why agents contract with Fairlane"
         title="Distribution, not competition"
-        sub="Carriers pay Fairlane for distribution. That leaves your commission exactly where it belongs — with you."
+        sub={
+          "Carriers pay Fairlane for distribution. That leaves your commission exactly where it belongs — with\u00A0you."
+        }
       />
       <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
         <BentoCard
