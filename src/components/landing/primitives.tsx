@@ -2,7 +2,7 @@ import type { LucideIcon } from "lucide-react";
 import type { Tone } from "./data";
 
 export const inputCls =
-  "w-full rounded-xl border border-slate-200/90 bg-[#f1f4f9] px-4 py-3 text-[14px] text-foreground placeholder:text-muted-foreground/60 outline-none transition focus:border-gold focus:bg-white focus:ring-2 focus:ring-gold/20";
+  "w-full rounded-md border border-slate-200/90 bg-[#f1f4f9] px-4 py-3 text-[14px] text-foreground placeholder:text-muted-foreground/60 outline-none transition focus:border-gold focus:bg-white focus:ring-2 focus:ring-gold/20";
 
 export function CheckDot() {
   return (

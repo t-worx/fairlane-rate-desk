@@ -123,7 +123,7 @@ export function LeadForm(p: LeadFormProps) {
         </Field>
       </div>
 
-      <div className="mt-5 rounded-2xl border border-slate-200/80 bg-[#f1f4f9]/80 p-4 sm:p-5">
+      <div className="mt-5 rounded-lg border border-slate-200/80 bg-[#f1f4f9]/80 p-4 sm:p-5">
         <label className="flex cursor-pointer items-start gap-3">
           <input
             type="checkbox"
@@ -152,7 +152,7 @@ export function LeadForm(p: LeadFormProps) {
       <div className="mt-6 flex justify-center">
         <button
           type="submit"
-          className="inline-flex items-center justify-center rounded-xl bg-[#b87c28] px-7 py-3.5 text-[15px] font-bold text-white shadow-sm transition hover:bg-[#a66f22] active:scale-[0.99]"
+          className="inline-flex items-center justify-center rounded-lg bg-[#b87c28] px-7 py-3.5 text-[15px] font-bold text-white shadow-sm transition hover:bg-[#a66f22] active:scale-[0.99]"
         >
           Send me rate alerts
         </button>
