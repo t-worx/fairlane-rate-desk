@@ -24,7 +24,7 @@ export function LeadForm(p: LeadFormProps) {
 
   if (p.submitted) {
     return (
-      <div className="rounded-2xl border border-gold/40 bg-card p-6 shadow-lg shadow-navy/5 sm:p-8">
+      <div className="rounded-lg border border-gold/40 bg-card p-6 shadow-lg shadow-navy/5 sm:p-8">
         <div className="flex items-center gap-3">
           <span className="grid size-10 place-items-center rounded-full bg-navy text-gold">
             <BadgeCheck className="size-5" aria-hidden />
@@ -56,7 +56,7 @@ export function LeadForm(p: LeadFormProps) {
         e.preventDefault();
         p.onSubmit();
       }}
-      className="rounded-3xl border border-border/80 bg-card p-6 shadow-2xl shadow-navy/10 sm:p-9"
+      className="rounded-lg border border-border/80 bg-card p-6 shadow-2xl shadow-navy/10 sm:p-9"
     >
       <div className="flex items-center gap-2.5">
         <Bell className="size-5 text-gold" aria-hidden />
