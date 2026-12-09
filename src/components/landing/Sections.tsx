@@ -228,19 +228,50 @@ export function BenefitsGrid() {
           body="Carriers pay Fairlane for distribution. You contract with and are paid directly by each carrier — Fairlane takes no share of your commission."
         />
         <BentoCard
-          icon={Layers3}
-          tone="gold"
-          className="sm:col-span-2 lg:col-span-1"
-          title="Your other contracts stay put"
-          body="Contracting with Fairlane doesn't disturb any contract you already hold elsewhere. Add us alongside whoever you're with."
-        />
-        <BentoCard
           icon={Building2}
           tone="gold"
-          className="sm:col-span-2 lg:col-span-1"
+          className="sm:col-span-2 lg:col-span-2"
           title="Independent — and has been since 1955"
           body="Fairlane Financial Corporation is an annuity marketing organization in Plantation, Florida, now in its third generation of family ownership. It is not owned by any insurance carrier."
         />
+      </div>
+    </section>
+  );
+}
+
+/* ---------- Keep your contracts band ---------- */
+export function KeepYourContracts() {
+  return (
+    <section className="border-b border-border/60 bg-navy text-cream">
+      <div className="mx-auto max-w-6xl px-4 py-14 sm:px-6 sm:py-20">
+        <div className="grid items-center gap-8 lg:grid-cols-2 lg:gap-16">
+          <div>
+            <span className="inline-flex items-center gap-2 rounded-full border border-gold/40 bg-white/5 px-3 py-1 text-[12px] font-semibold uppercase tracking-[0.12em] text-gold">
+              No switching required
+            </span>
+            <h2 className="mt-5 font-display text-4xl font-extrabold leading-[1.05] tracking-tight text-cream sm:text-5xl lg:text-[52px]">
+              You keep every contract you already have.
+            </h2>
+          </div>
+          <div className="lg:py-2">
+            <p className="max-w-md text-[16px] leading-relaxed text-cream/75">
+              Nothing moves and nothing gets replaced. Whoever you're contracted through today stays
+              exactly as it is — Fairlane adds carriers, it doesn't take any away.
+            </p>
+            <div className="mt-7 flex flex-col items-start gap-3">
+              <a
+                href="#alert-form"
+                className="inline-flex items-center gap-2 rounded-full bg-gold px-5 py-3 text-sm font-bold text-navy-deep transition-colors hover:brightness-110"
+              >
+                Start with the rate alerts
+                <ArrowRight className="size-4" aria-hidden />
+              </a>
+              <span className="text-[13px] text-cream/55">
+                Name and email. No application, no commitment.
+              </span>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
   );

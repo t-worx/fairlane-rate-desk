@@ -5,6 +5,7 @@ import {
   Hero,
   RateFeature,
   BenefitsGrid,
+  KeepYourContracts,
   CarrierRatings,
   HowContracting,
   WhatWeDo,
@@ -42,6 +43,7 @@ function Index() {
         </Hero>
         <RateFeature />
         <BenefitsGrid />
+        <KeepYourContracts />
         <CarrierRatings />
         <HowContracting />
         <WhatWeDo />
