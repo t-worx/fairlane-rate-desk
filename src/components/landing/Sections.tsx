@@ -285,6 +285,7 @@ export function CarrierRatings() {
     <section className="border-y border-border/60 bg-surface">
       <div className="mx-auto max-w-6xl px-4 py-14 sm:px-6 sm:py-20">
         <SectionHeading
+          center
           kicker="AM Best financial strength ratings"
           title="Carriers you can actually place"
           sub="The ratings behind the rates Fairlane represents."
