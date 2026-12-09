@@ -111,7 +111,7 @@ export function Hero({ children }: { children: React.ReactNode }) {
                 <CheckDot /> Won't disturb your other contracts
               </li>
               <li className="inline-flex items-center gap-2">
-                <CheckDot /> Same-day carrier appointments
+                <CheckDot /> Same-hour and same-day service
               </li>
             </ul>
             <div className="mt-7 flex items-center gap-3">
@@ -168,7 +168,7 @@ export function RateFeature() {
           <div>
             <span className="inline-flex items-center gap-2 rounded-full border border-gold/40 bg-white/5 px-3 py-1 text-[12px] font-semibold text-gold">
               <Layers3 className="size-3.5" aria-hidden />
-              This week's featured rate
+              Featured rate
             </span>
             <h2 className="mt-4 font-display text-3xl font-extrabold leading-tight text-cream sm:text-4xl">
               Clear Spring Life
@@ -213,7 +213,7 @@ export function BenefitsGrid() {
         <BentoCard
           icon={Bell}
           tone="navy"
-          className="sm:col-span-2 lg:row-span-2"
+          className="sm:col-span-2 lg:col-span-2"
           title="Same-day rate alerts"
           body="Fairlane sends an alert every time one of its 27 carriers changes a rate. Contracted agents get them the day it happens — not a digest, not a digest of a digest."
         />
@@ -237,7 +237,7 @@ export function BenefitsGrid() {
         <BentoCard
           icon={Building2}
           tone="gold"
-          className="sm:col-span-2 lg:col-span-2"
+          className="sm:col-span-2 lg:col-span-1"
           title="Independent — and has been since 1955"
           body="Fairlane Financial Corporation is an annuity marketing organization in Plantation, Florida, now in its third generation of family ownership. It is not owned by any insurance carrier."
         />
@@ -483,6 +483,9 @@ export function Footer() {
               </a>
               <a href="#terms" className="underline hover:text-gold">
                 Terms
+              </a>
+              <a href="#unsubscribe" className="underline hover:text-gold">
+                Unsubscribe
               </a>
             </div>
           </div>
