@@ -52,7 +52,7 @@ export function SectionHeading({
       </h2>
       {sub && (
         <p
-          className={`mt-3 text-[15px] leading-relaxed text-muted-foreground ${noWrapSub ? "sm:whitespace-nowrap" : ""}`}
+          className={`mt-3 text-[17px] leading-relaxed text-muted-foreground sm:text-[18px] ${noWrapSub ? "sm:whitespace-nowrap" : ""}`}
         >
           {sub}
         </p>
