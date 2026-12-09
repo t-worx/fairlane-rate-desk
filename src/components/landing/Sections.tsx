@@ -418,6 +418,7 @@ export function WhatWeDo() {
     <section className="border-t border-border/60 bg-surface">
       <div className="mx-auto max-w-6xl px-4 py-14 sm:px-6 sm:py-20">
         <SectionHeading
+          center
           kicker="Beyond alerts"
           title="A desk that actually answers"
           sub="Fairlane runs illustrations, answers product and policy questions, and shepherds a policy from submission through to issue."

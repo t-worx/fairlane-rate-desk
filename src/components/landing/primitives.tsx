@@ -33,13 +33,15 @@ export function SectionHeading({
   kicker,
   title,
   sub,
+  center = false,
 }: {
   kicker: string;
   title: string;
   sub?: string;
+  center?: boolean;
 }) {
   return (
-    <div className="max-w-2xl">
+    <div className={`max-w-2xl ${center ? "mx-auto text-center" : ""}`}>
       <span className="text-[12px] font-bold uppercase tracking-[0.16em] text-gold">{kicker}</span>
       <h2 className="mt-2 font-display text-2xl font-extrabold tracking-tight text-navy-deep sm:text-3xl">
         {title}
