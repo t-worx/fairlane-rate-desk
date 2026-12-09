@@ -152,7 +152,7 @@ export function LeadForm(p: LeadFormProps) {
       <div className="mt-6 flex justify-center">
         <button
           type="submit"
-          className="inline-flex items-center justify-center rounded-lg bg-[#b87c28] px-7 py-3.5 text-[15px] font-bold text-white shadow-sm transition hover:bg-[#a66f22] active:scale-[0.99]"
+          className="inline-flex items-center justify-center rounded-full bg-gold px-7 py-3.5 text-[15px] font-bold text-navy-deep shadow-sm transition hover:brightness-110 active:scale-[0.99]"
         >
           Send me rate alerts
         </button>

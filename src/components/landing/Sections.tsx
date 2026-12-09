@@ -349,6 +349,7 @@ export function HowContracting() {
             kicker="Contracting"
             title="Live in days, not weeks"
             sub="Most agents are live within two days to a week. About an hour with carriers on SureLC."
+            center
           />
           <div className="mt-8 grid gap-4 sm:grid-cols-2">
             <StatCard value="2–7" unit="days" label="Typical time to live" />
