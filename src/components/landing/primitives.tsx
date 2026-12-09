@@ -2,7 +2,7 @@ import type { LucideIcon } from "lucide-react";
 import type { Tone } from "./data";
 
 export const inputCls =
-  "w-full rounded-lg border border-input bg-background px-3 py-2.5 text-[14px] text-foreground placeholder:text-muted-foreground/70 outline-none transition focus:border-navy focus:ring-2 focus:ring-navy/20";
+  "w-full rounded-xl border border-slate-200/90 bg-[#f1f4f9] px-4 py-3 text-[14px] text-foreground placeholder:text-muted-foreground/60 outline-none transition focus:border-gold focus:bg-white focus:ring-2 focus:ring-gold/20";
 
 export function CheckDot() {
   return (
@@ -121,11 +121,11 @@ export function Field({
     <div>
       <label
         htmlFor={htmlFor}
-        className="mb-1.5 flex items-center gap-1.5 text-[12px] font-semibold text-foreground"
+        className="mb-2 flex items-center gap-2 text-[14px] font-semibold text-slate-800"
       >
-        {label}
+        <span>{label}</span>
         {optional && (
-          <span className="rounded-full bg-muted px-1.5 py-0.5 text-[10px] font-medium text-muted-foreground">
+          <span className="rounded-full bg-slate-200/70 px-2 py-0.5 text-[11px] font-medium text-slate-600">
             optional
           </span>
         )}

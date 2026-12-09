@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { Bell, Send, BadgeCheck } from "lucide-react";
+import { Bell, BadgeCheck } from "lucide-react";
 import { Field, inputCls } from "./primitives";
 import { TRACKING } from "./data";
 import { postTrackingEvent, getTrackingSessionId } from "@/lib/tracking";
@@ -56,17 +56,19 @@ export function LeadForm(p: LeadFormProps) {
         e.preventDefault();
         p.onSubmit();
       }}
-      className="rounded-2xl border border-border bg-card p-5 shadow-xl shadow-navy/10 sm:p-7"
+      className="rounded-3xl border border-border/80 bg-card p-6 shadow-2xl shadow-navy/10 sm:p-9"
     >
-      <div className="flex items-center gap-2 text-navy">
+      <div className="flex items-center gap-2.5">
         <Bell className="size-5 text-gold" aria-hidden />
-        <h2 className="font-display text-lg font-bold text-navy-deep">Get rate alerts</h2>
+        <h2 className="font-display text-2xl font-bold tracking-tight text-navy-deep sm:text-[26px]">
+          Get rate alerts
+        </h2>
       </div>
-      <p className="mt-1.5 text-[13px] text-muted-foreground">
-        Name and email is all we need. Add your mobile for texts (optional).
+      <p className="mt-2 text-[14px] leading-relaxed text-muted-foreground">
+        Name and email is all we need. Add your mobile for texts and calls — optional.
       </p>
 
-      <div className="mt-5 grid grid-cols-2 gap-3">
+      <div className="mt-6 grid grid-cols-2 gap-4">
         <Field label="First name" htmlFor="first_name">
           <input
             id="first_name"
@@ -91,7 +93,7 @@ export function LeadForm(p: LeadFormProps) {
         </Field>
       </div>
 
-      <div className="mt-3">
+      <div className="mt-4">
         <Field label="Email" htmlFor="email">
           <input
             id="email"
@@ -106,7 +108,7 @@ export function LeadForm(p: LeadFormProps) {
         </Field>
       </div>
 
-      <div className="mt-3">
+      <div className="mt-4">
         <Field label="Mobile phone" htmlFor="phone" optional>
           <input
             id="phone"
@@ -121,44 +123,43 @@ export function LeadForm(p: LeadFormProps) {
         </Field>
       </div>
 
-      {phoneTouched && (
-        <div className="mt-4 rounded-xl border border-border bg-surface/70 p-3.5">
-          <label className="flex cursor-pointer items-start gap-2.5">
-            <input
-              type="checkbox"
-              name="mobile_consent"
-              checked={p.consent}
-              onChange={(e) => p.onConsent(e.target.checked)}
-              className="mt-0.5 size-4 shrink-0 rounded border-input accent-[oklch(0.4_0.05_258)]"
-            />
-            <span className="text-[11.5px] leading-relaxed text-muted-foreground">
-              I agree that Fairlane Financial Corporation and its agents may contact me at the phone
-              number I provided, including by automated dialing, prerecorded or artificial voice
-              (including AI-generated voice), text message, and voicemail. Consent is not a
-              condition of contracting or of receiving rate alerts. Message frequency varies.
-              Message and data rates may apply. Reply STOP to opt out, HELP for help.
-            </span>
-          </label>
-          <div className="mt-2 flex flex-wrap gap-x-3 gap-y-1 pl-6 text-[11px] font-medium">
-            <a href="#privacy" className="text-navy underline underline-offset-2 hover:text-gold">
-              Privacy policy
+      <div className="mt-5 rounded-2xl border border-slate-200/80 bg-[#f1f4f9]/80 p-4 sm:p-5">
+        <label className="flex cursor-pointer items-start gap-3">
+          <input
+            type="checkbox"
+            name="mobile_consent"
+            checked={p.consent}
+            onChange={(e) => p.onConsent(e.target.checked)}
+            className="mt-0.5 size-4 shrink-0 rounded border-slate-300 accent-[oklch(0.65_0.13_70)]"
+          />
+          <span className="text-[12px] leading-relaxed text-slate-600">
+            Optional. I agree that Fairlane Financial Corporation and its agents may contact me at
+            the phone number I provided, including by automated dialing, prerecorded or artificial
+            voice (including AI-generated voice), text message, and voicemail. Consent is not a
+            condition of contracting or of receiving rate alerts. Message frequency varies. Message
+            and data rates may apply. Reply STOP to opt out, HELP for help.{" "}
+            <a href="#privacy" className="underline hover:text-gold">
+              Privacy Policy
             </a>
-            <a href="#terms" className="text-navy underline underline-offset-2 hover:text-gold">
+            {" · "}
+            <a href="#terms" className="underline hover:text-gold">
               Terms
             </a>
-          </div>
-        </div>
-      )}
+          </span>
+        </label>
+      </div>
 
-      <button
-        type="submit"
-        className="mt-5 flex w-full items-center justify-center gap-2 rounded-full bg-navy px-5 py-3 text-sm font-semibold text-cream transition-colors hover:bg-navy-deep"
-      >
-        <Send className="size-4" aria-hidden />
-        Send me rate alerts
-      </button>
-      <p className="mt-3 text-center text-[11px] text-muted-foreground">
-        For licensed insurance professionals only.
+      <div className="mt-6 flex justify-center">
+        <button
+          type="submit"
+          className="inline-flex items-center justify-center rounded-xl bg-[#b87c28] px-7 py-3.5 text-[15px] font-bold text-white shadow-sm transition hover:bg-[#a66f22] active:scale-[0.99]"
+        >
+          Send me rate alerts
+        </button>
+      </div>
+
+      <p className="mt-5 text-center text-[12px] leading-normal text-muted-foreground">
+        For licensed insurance professionals only. We don't sell your information.
       </p>
     </form>
   );
