@@ -84,7 +84,7 @@ export function Hero({ children }: { children: React.ReactNode }) {
               <BadgeCheck className="size-3.5 text-gold" aria-hidden />
               For licensed insurance professionals
             </span>
-            <h1 className="mt-5 font-display text-[34px] font-extrabold leading-[1.05] tracking-tight text-navy-deep sm:text-5xl lg:text-[56px]">
+            <h1 className="mt-5 font-sans text-[34px] font-extrabold leading-[1.05] tracking-tight text-navy-deep sm:text-5xl lg:text-[56px]">
               Every time a carrier
               <br className="hidden sm:block" />
               <span className="text-navy"> changes a rate,</span>
