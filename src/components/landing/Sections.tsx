@@ -122,12 +122,12 @@ export function Hero({ children }: { children: React.ReactNode }) {
                 Start my rate alerts
                 <ArrowRight className="size-4" aria-hidden />
               </a>
-              <span className="text-[12px] text-muted-foreground">
+              <span className="text-[14px] text-muted-foreground">
                 Takes about a minute. No cost.
               </span>
             </div>
             <div className="mt-8 h-px bg-gradient-to-r from-transparent via-gold/70 to-transparent" />
-            <p className="mt-4 text-[12px] leading-relaxed text-muted-foreground">
+            <p className="mt-4 text-[14px] leading-relaxed text-muted-foreground">
               Fairlane Financial Corporation is an annuity marketing organization in Plantation,
               Florida — chartered in 1955, now in its third generation of family ownership, and not
               owned by any insurance carrier.
