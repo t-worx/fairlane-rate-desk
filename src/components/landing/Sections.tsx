@@ -205,6 +205,7 @@ export function BenefitsGrid() {
   return (
     <section className="mx-auto max-w-6xl px-4 py-14 sm:px-6 sm:py-20">
       <SectionHeading
+        center
         kicker="Why agents contract with Fairlane"
         title="Distribution, not competition"
         sub="Carriers pay Fairlane for distribution. That leaves your commission exactly where it belongs — with you."
