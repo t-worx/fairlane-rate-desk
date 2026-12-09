@@ -17,6 +17,7 @@ import {
   CARRIERS_A_MINUS,
   CONTRACT_ITEMS,
 } from "./data";
+import { Link } from "@tanstack/react-router";
 
 /* ---------- Announce bar ---------- */
 export function AnnounceBar() {
@@ -48,13 +49,14 @@ export function Header() {
             </span>
           </span>
         </a>
-        <a
-          href="#alert-form"
+        <Link
+          to="/"
+          hash="alert-form"
           className="inline-flex items-center gap-1.5 rounded-full bg-navy px-3.5 py-2 text-[13px] font-semibold text-cream transition-colors hover:bg-navy-deep sm:px-5"
         >
           <Bell className="size-3.5" aria-hidden />
           Get rate alerts
-        </a>
+        </Link>
       </div>
     </header>
   );
@@ -504,17 +506,17 @@ export function Footer() {
             <p>annuityagentdesk.com</p>
             <p>1200 S. Pine Is. Rd. #100</p>
             <p>Plantation, FL 33324</p>
-            <div id="privacy" className="mt-4 text-[12px] text-cream/45">
+            <div className="mt-4 text-[12px] text-cream/45">
               For licensed insurance professionals only. Not intended for use in soliciting annuity
               sales from the public.
             </div>
-            <div id="terms" className="mt-3 flex gap-4 text-[12px]">
-              <a href="#privacy" className="underline hover:text-gold">
+            <div className="mt-3 flex gap-4 text-[12px]">
+              <Link to="/privacy" className="underline hover:text-gold">
                 Privacy policy
-              </a>
-              <a href="#terms" className="underline hover:text-gold">
+              </Link>
+              <Link to="/terms" className="underline hover:text-gold">
                 Terms
-              </a>
+              </Link>
               <a href="#unsubscribe" className="underline hover:text-gold">
                 Unsubscribe
               </a>

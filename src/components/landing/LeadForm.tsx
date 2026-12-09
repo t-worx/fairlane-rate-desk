@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { Link } from "@tanstack/react-router";
 import { Bell, BadgeCheck } from "lucide-react";
 import { Field, inputCls } from "./primitives";
 import { TRACKING } from "./data";
@@ -138,13 +139,13 @@ export function LeadForm(p: LeadFormProps) {
             voice (including AI-generated voice), text message, and voicemail. Consent is not a
             condition of contracting or of receiving rate alerts. Message frequency varies. Message
             and data rates may apply. Reply STOP to opt out, HELP for help.{" "}
-            <a href="#privacy" className="underline hover:text-gold">
+            <Link to="/privacy" className="underline hover:text-gold">
               Privacy Policy
-            </a>
+            </Link>
             {" · "}
-            <a href="#terms" className="underline hover:text-gold">
+            <Link to="/terms" className="underline hover:text-gold">
               Terms
-            </a>
+            </Link>
           </span>
         </label>
       </div>
