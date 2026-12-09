@@ -34,19 +34,29 @@ export function SectionHeading({
   title,
   sub,
   center = false,
+  noWrapSub = false,
 }: {
   kicker: string;
   title: string;
   sub?: string;
   center?: boolean;
+  noWrapSub?: boolean;
 }) {
   return (
-    <div className={`max-w-2xl ${center ? "mx-auto text-center" : ""}`}>
+    <div
+      className={`max-w-2xl ${center ? "mx-auto text-center" : ""} ${noWrapSub ? "sm:max-w-none" : ""}`}
+    >
       <span className="text-[12px] font-bold uppercase tracking-[0.16em] text-gold">{kicker}</span>
       <h2 className="mt-2 font-display text-2xl font-extrabold tracking-tight text-navy-deep sm:text-3xl">
         {title}
       </h2>
-      {sub && <p className="mt-3 text-[15px] leading-relaxed text-muted-foreground">{sub}</p>}
+      {sub && (
+        <p
+          className={`mt-3 text-[15px] leading-relaxed text-muted-foreground ${noWrapSub ? "sm:whitespace-nowrap" : ""}`}
+        >
+          {sub}
+        </p>
+      )}
     </div>
   );
 }

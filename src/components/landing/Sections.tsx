@@ -206,11 +206,10 @@ export function BenefitsGrid() {
     <section className="mx-auto max-w-6xl px-4 py-14 sm:px-6 sm:py-20">
       <SectionHeading
         center
+        noWrapSub
         kicker="Why agents contract with Fairlane"
         title="Distribution, not competition"
-        sub={
-          "Carriers pay Fairlane for distribution. That leaves your commission exactly where it belongs — with\u00A0you."
-        }
+        sub="Carriers pay Fairlane for distribution. That leaves your commission exactly where it belongs — with you."
       />
       <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
         <BentoCard
