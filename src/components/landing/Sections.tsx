@@ -8,7 +8,6 @@ import {
   Clock3,
   LifeBuoy,
   ArrowRight,
-  Landmark,
 } from "lucide-react";
 import { Logo, SectionHeading, BentoCard } from "./primitives";
 import {
@@ -49,10 +48,6 @@ export function Header() {
             </span>
           </span>
         </a>
-        <div className="hidden items-center gap-2 text-[12px] text-muted-foreground sm:flex">
-          <Landmark className="size-3.5 text-gold" aria-hidden />
-          <span>Plantation, Florida</span>
-        </div>
         <a
           href="#alert-form"
           className="inline-flex items-center gap-1.5 rounded-full bg-navy px-3.5 py-2 text-[13px] font-semibold text-cream transition-colors hover:bg-navy-deep sm:px-5"
