@@ -100,7 +100,7 @@ export function BentoCard({
       </span>
       <div>
         <h3 className="font-display text-lg font-bold tracking-tight">{title}</h3>
-        <p className={`mt-2 text-[14px] leading-relaxed ${bodyTones[tone]}`}>{body}</p>
+        <p className={`mt-2 text-[15px] leading-relaxed ${bodyTones[tone]}`}>{body}</p>
       </div>
     </div>
   );
