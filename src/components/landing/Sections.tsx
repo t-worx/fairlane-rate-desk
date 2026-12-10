@@ -15,6 +15,9 @@ import {
   CARRIERS_A_PLUS,
   CARRIERS_A,
   CARRIERS_A_MINUS,
+  CARRIERS_B_PLUS_PLUS,
+  CARRIERS_B_PLUS,
+  CARRIERS_B_MINUS,
   CONTRACT_ITEMS,
 } from "./data";
 import { Link } from "@tanstack/react-router";
@@ -292,11 +295,14 @@ export function CarrierRatings() {
           <RatingBlock grade="A+" label="Superior" carriers={CARRIERS_A_PLUS} />
           <RatingBlock grade="A" label="Excellent" carriers={CARRIERS_A} />
           <RatingBlock grade="A−" label="Excellent" carriers={CARRIERS_A_MINUS} />
+          <RatingBlock grade="B++" label="Good" carriers={CARRIERS_B_PLUS_PLUS} />
+          <RatingBlock grade="B+" label="Good" carriers={CARRIERS_B_PLUS} />
+          <RatingBlock grade="B−" label="Fair" carriers={CARRIERS_B_MINUS} />
         </div>
         <p className="mt-8 text-[12px] leading-relaxed text-muted-foreground">
-          Showing carriers with products currently approved in your state. Ratings are AM Best
-          financial strength ratings of the issuing carriers, shown for reference and subject to
-          change. Neither Fairlane Financial Corporation nor this page is a carrier or underwriter.
+          Fairlane's current carrier list. Ratings are AM Best financial strength ratings of the
+          issuing carriers, shown for reference and subject to change. Neither Fairlane Financial
+          Corporation nor this page is a carrier or underwriter.
         </p>
       </div>
     </section>
