@@ -40,7 +40,7 @@ function PrivacyPolicy() {
         </p>
       </LegalSection>
 
-      <LegalSection title="Information we collect">
+      <LegalSection title="Information you give us">
         <p>When you sign up for rate alerts, we collect:</p>
         <LegalList
           items={["First name and last name", "Email address", "Mobile phone number (optional)"]}
@@ -52,12 +52,22 @@ function PrivacyPolicy() {
         </p>
       </LegalSection>
 
+      <LegalSection title="Information collected automatically">
+        <p>
+          When you submit the sign-up form, our form service records the page you submitted from,
+          your browser and device type, and a session identifier that ties the submission to that
+          visit. We use this to confirm the form worked and to understand which pages bring agents
+          to the site.
+        </p>
+      </LegalSection>
+
       <LegalSection title="How we use your information">
         <LegalList
           items={[
-            "To send annuity rate alerts when one of our 27 carriers changes a rate",
+            "To send annuity rate alerts when one of the carriers Fairlane represents changes a rate",
             "To contact you about contracting with Fairlane and its carriers",
             "To answer your product and policy questions",
+            "To keep records of who receives our alerts and who has asked us to stop",
           ]}
         />
       </LegalSection>
@@ -73,6 +83,18 @@ function PrivacyPolicy() {
         </p>
       </LegalSection>
 
+      <LegalSection title="Who we share information with">
+        <p>We share information only as needed to run the service:</p>
+        <LegalList
+          items={[
+            "Carriers you ask to be appointed with, so they can process your contracting paperwork",
+            "Service providers that deliver our email and record form submissions, under agreements that limit their use of the data to providing that service",
+            "Regulators, courts, or other parties when the law requires it",
+          ]}
+        />
+        <p>We do not sell your information.</p>
+      </LegalSection>
+
       <LegalSection title="What we don&rsquo;t do">
         <p>We do not sell your information to third parties.</p>
         <p>
@@ -84,11 +106,48 @@ function PrivacyPolicy() {
         </p>
       </LegalSection>
 
+      <LegalSection title="Cookies &amp; session identifiers">
+        <p>
+          This site does not use advertising or third-party marketing cookies. Our form service may
+          set a session identifier so that a submission can be matched to the visit that produced
+          it. You can clear or block cookies in your browser; the sign-up form still works.
+        </p>
+      </LegalSection>
+
       <LegalSection title="Data retention &amp; deletion">
         <p>
           We retain your information for as long as you are receiving rate alerts or are otherwise
           engaged with Fairlane. You may request deletion of your information at any time by
           contacting us at the address below.
+        </p>
+      </LegalSection>
+
+      <LegalSection title="Your choices">
+        <LegalList
+          items={[
+            "Unsubscribe from rate alerts using the link in any alert email",
+            "Reply STOP to any text message to stop texts, or HELP for help",
+            "Ask us to correct or delete the information we hold about you",
+          ]}
+        />
+        <p>
+          Requests can be sent to the address at the bottom of this page. We will honor them within
+          a reasonable time.
+        </p>
+      </LegalSection>
+
+      <LegalSection title="Security">
+        <p>
+          Information you submit is transmitted over an encrypted connection and stored in systems
+          we control or that our service providers operate on our behalf. No method of transmission
+          or storage is completely secure, so we cannot guarantee absolute security.
+        </p>
+      </LegalSection>
+
+      <LegalSection title="Children">
+        <p>
+          This site is for licensed insurance professionals and is not directed to anyone under 18.
+          We do not knowingly collect information from children.
         </p>
       </LegalSection>
 

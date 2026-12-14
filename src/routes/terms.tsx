@@ -38,7 +38,7 @@ function Terms() {
         <p>
           Fairlane Financial Corporation is an annuity marketing organization in Plantation, Florida
           — chartered in 1955, now in its third generation of family ownership, and not owned by any
-          insurance carrier. Fairlane represents 27 carriers.
+          insurance carrier. Fairlane represents a panel of annuity carriers.
         </p>
       </LegalSection>
 
@@ -46,7 +46,8 @@ function Terms() {
         <p>
           Rate alerts are provided as a courtesy to contracted agents and to professionals who have
           signed up on this site. Rates are set by the issuing carriers and are subject to change
-          without notice. Fairlane does not set carrier rates.
+          without notice. Fairlane does not set carrier rates. Alerts are sent as a convenience and
+          delivery is not guaranteed.
         </p>
       </LegalSection>
 
@@ -67,6 +68,30 @@ function Terms() {
         </p>
       </LegalSection>
 
+      <LegalSection title="Acceptable use">
+        <p>
+          You agree to use this site only for lawful purposes and only in your capacity as a
+          licensed insurance professional. Do not submit information that is false, or that belongs
+          to someone else without their permission.
+        </p>
+      </LegalSection>
+
+      <LegalSection title="Intellectual property">
+        <p>
+          The text, layout, and design of this site belong to Fairlane Financial Corporation.
+          Carrier names and ratings are the property of the respective carriers and rating agencies
+          and are used for reference.
+        </p>
+      </LegalSection>
+
+      <LegalSection title="No advice, no offer">
+        <p>
+          Nothing on this site is legal, tax, or investment advice, and nothing on it is an offer to
+          sell or a solicitation to buy an annuity. Annuity products are issued by the carriers and
+          are subject to their terms, conditions, and suitability requirements.
+        </p>
+      </LegalSection>
+
       <LegalSection title="No warranties">
         <p>
           This site does not guarantee the availability of any product, rate, or carrier
@@ -80,6 +105,18 @@ function Terms() {
           Fairlane is not a carrier or underwriter. Annuity products are issued by the carriers, not
           by Fairlane. All products are subject to the terms, conditions, and underwriting
           requirements of the issuing carrier.
+        </p>
+        <p>
+          To the extent permitted by law, Fairlane is not liable for indirect, incidental, or
+          consequential damages arising from your use of this site or reliance on the information on
+          it.
+        </p>
+      </LegalSection>
+
+      <LegalSection title="Governing law">
+        <p>
+          These terms are governed by the laws of the State of Florida, without regard to its
+          conflict-of-law rules.
         </p>
       </LegalSection>
 
