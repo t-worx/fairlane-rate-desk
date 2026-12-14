@@ -75,9 +75,9 @@ export function BentoCard({
   tone?: Tone;
 }) {
   const tones = {
-    default: "bg-card text-foreground border-border",
-    navy: "bg-navy text-cream border-transparent",
-    gold: "bg-gold-soft/70 text-navy-deep border-gold/30",
+    default: "bg-card text-foreground border-border hover:border-gold/40",
+    navy: "bg-navy text-cream border-transparent hover:border-gold/30",
+    gold: "bg-gold-soft/70 text-navy-deep border-gold/30 hover:border-gold/60",
   } as const;
   const iconTones = {
     default: "text-gold",
@@ -91,7 +91,7 @@ export function BentoCard({
   } as const;
   return (
     <div
-      className={`flex flex-col gap-4 rounded-2xl border p-6 shadow-sm sm:p-7 ${tones[tone]} ${className ?? ""}`}
+      className={`flex flex-col gap-4 rounded-2xl border p-6 shadow-sm transition duration-200 ease-out hover:-translate-y-0.5 hover:shadow-md motion-reduce:hover:translate-y-0 sm:p-7 ${tones[tone]} ${className ?? ""}`}
     >
       <span
         className={`grid size-11 shrink-0 place-items-center rounded-xl ${tone === "default" ? "bg-navy/5" : "bg-white/10"}`}

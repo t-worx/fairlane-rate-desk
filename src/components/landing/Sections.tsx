@@ -322,7 +322,7 @@ function RatingBlock({
 }) {
   return (
     <div
-      className={`flex flex-col rounded-2xl border p-6 ${tone === "top" ? "border-gold/40 bg-card shadow-md shadow-navy/5" : "border-border bg-card"}`}
+      className={`flex flex-col rounded-2xl border p-6 transition duration-200 ease-out hover:-translate-y-0.5 hover:shadow-md motion-reduce:hover:translate-y-0 ${tone === "top" ? "border-gold/40 bg-card shadow-md shadow-navy/5 hover:border-gold/70" : "border-border bg-card hover:border-gold/40"}`}
     >
       <div className="flex items-baseline gap-3">
         <span
@@ -371,7 +371,7 @@ export function HowContracting() {
             </p>
           </div>
         </div>
-        <div className="rounded-2xl border border-border bg-card p-6 shadow-sm sm:p-7">
+        <div className="rounded-2xl border border-border bg-card p-6 shadow-sm transition duration-200 ease-out hover:-translate-y-0.5 hover:border-gold/40 hover:shadow-md motion-reduce:hover:translate-y-0 sm:p-7">
           <div className="flex items-center gap-2 text-navy">
             <FileSignature className="size-5 text-gold" aria-hidden />
             <h3 className="font-display text-lg font-bold text-navy-deep">What you'll need</h3>
@@ -409,7 +409,7 @@ export function HowContracting() {
 
 function StatCard({ value, unit, label }: { value: string; unit: string; label: string }) {
   return (
-    <div className="rounded-2xl border border-border bg-card p-5 text-center">
+    <div className="rounded-2xl border border-border bg-card p-5 text-center transition duration-200 ease-out hover:-translate-y-0.5 hover:border-gold/40 hover:shadow-md motion-reduce:hover:translate-y-0">
       <div className="font-display text-3xl font-extrabold text-navy">
         {value}
         <span className="ml-1 text-base font-semibold text-muted-foreground">{unit}</span>
@@ -479,7 +479,7 @@ function ServiceCard({
   body: string;
 }) {
   return (
-    <div className="rounded-2xl border border-border bg-card p-6">
+    <div className="rounded-2xl border border-border bg-card p-6 transition duration-200 ease-out hover:-translate-y-0.5 hover:border-gold/40 hover:shadow-md motion-reduce:hover:translate-y-0">
       <span className="grid size-11 place-items-center rounded-xl bg-navy/5">
         <Icon className="size-5 text-gold" aria-hidden />
       </span>
