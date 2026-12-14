@@ -91,7 +91,7 @@ export function BentoCard({
   } as const;
   return (
     <div
-      className={`flex flex-col gap-4 rounded-2xl border p-6 shadow-sm transition duration-200 ease-out hover:-translate-y-0.5 hover:shadow-md motion-reduce:hover:translate-y-0 sm:p-7 ${tones[tone]} ${className ?? ""}`}
+      className={`flex flex-col gap-4 rounded-2xl border p-6 shadow-none transition duration-200 ease-out hover:-translate-y-0.5 hover:shadow-md motion-reduce:hover:translate-y-0 sm:p-7 ${tones[tone]} ${className ?? ""}`}
     >
       <span
         className={`grid size-11 shrink-0 place-items-center rounded-xl ${tone === "default" ? "bg-navy/5" : "bg-white/10"}`}
