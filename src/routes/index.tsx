@@ -31,13 +31,15 @@ function Index() {
             lastName={form.lastName}
             email={form.email}
             phone={form.phone}
-            consent={form.consent}
+            consentInfo={form.consentInfo}
+            consentPromo={form.consentPromo}
             submitted={form.submitted}
             onFirstName={form.setFirstName}
             onLastName={form.setLastName}
             onEmail={form.setEmail}
             onPhone={form.onPhone}
-            onConsent={form.setConsent}
+            onConsentInfo={form.setConsentInfo}
+            onConsentPromo={form.setConsentPromo}
             onSubmit={form.onSubmit}
           />
         </Hero>

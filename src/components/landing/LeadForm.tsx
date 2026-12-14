@@ -10,13 +10,15 @@ export interface LeadFormProps {
   lastName: string;
   email: string;
   phone: string;
-  consent: boolean;
+  consentInfo: boolean;
+  consentPromo: boolean;
   submitted: boolean;
   onFirstName: (v: string) => void;
   onLastName: (v: string) => void;
   onEmail: (v: string) => void;
   onPhone: (v: string) => void;
-  onConsent: (v: boolean) => void;
+  onConsentInfo: (v: boolean) => void;
+  onConsentPromo: (v: boolean) => void;
   onSubmit: () => void;
 }
 
@@ -125,29 +127,49 @@ export function LeadForm(p: LeadFormProps) {
       </div>
 
       <div className="mt-5 rounded-lg border border-slate-200/80 bg-[#f1f4f9]/80 p-4 sm:p-5">
-        <label className="flex cursor-pointer items-start gap-3">
-          <input
-            type="checkbox"
-            name="mobile_consent"
-            checked={p.consent}
-            onChange={(e) => p.onConsent(e.target.checked)}
-            className="mt-0.5 size-4 shrink-0 rounded border-slate-300 accent-[oklch(0.65_0.13_70)]"
-          />
-          <span className="text-[12px] leading-relaxed text-slate-600">
-            Optional. I agree that Fairlane Financial Corporation and its agents may contact me at
-            the phone number I provided, including by automated dialing, prerecorded or artificial
-            voice (including AI-generated voice), text message, and voicemail. Consent is not a
-            condition of contracting or of receiving rate alerts. Message frequency varies. Message
-            and data rates may apply. Reply STOP to opt out, HELP for help.{" "}
-            <Link to="/privacy" className="underline hover:text-gold">
-              Privacy Policy
-            </Link>
-            {" · "}
-            <Link to="/terms" className="underline hover:text-gold">
-              Terms
-            </Link>
-          </span>
-        </label>
+        <div className="flex flex-col gap-4">
+          <label className="flex cursor-pointer items-start gap-3">
+            <input
+              type="checkbox"
+              name="consent_informational"
+              required
+              checked={p.consentInfo}
+              onChange={(e) => p.onConsentInfo(e.target.checked)}
+              className="mt-0.5 size-4 shrink-0 rounded border-slate-300 accent-gold"
+            />
+            <span className="text-[12px] leading-relaxed text-slate-600">
+              I consent to receive non-marketing messages about inquiry responses, informational
+              follow-ups, and service-related confirmations from Fairlane Financial Corporation.
+              Message frequency varies, up to 4 messages per month. Message &amp; data rates may
+              apply. Text HELP for assistance. Reply STOP to opt out.
+            </span>
+          </label>
+          <label className="flex cursor-pointer items-start gap-3">
+            <input
+              type="checkbox"
+              name="consent_promotional"
+              required
+              checked={p.consentPromo}
+              onChange={(e) => p.onConsentPromo(e.target.checked)}
+              className="mt-0.5 size-4 shrink-0 rounded border-slate-300 accent-gold"
+            />
+            <span className="text-[12px] leading-relaxed text-slate-600">
+              I consent to receive promotional notifications about annuity product updates, annuity
+              marketing information, and industry education content from Fairlane Financial
+              Corporation at the phone number provided. Message frequency varies, up to 4 messages
+              per month. Message &amp; data rates may apply. Text HELP for assistance. Reply STOP to
+              opt out.
+            </span>
+          </label>
+        </div>
+        <div className="mt-4 flex gap-4 text-[12px] text-slate-500">
+          <Link to="/privacy" className="underline hover:text-gold">
+            Privacy Policy
+          </Link>
+          <Link to="/terms" className="underline hover:text-gold">
+            Terms
+          </Link>
+        </div>
       </div>
 
       <div className="mt-6 flex justify-center">
@@ -171,16 +193,21 @@ export function useLeadForm() {
   const [lastName, setLastName] = useState("");
   const [email, setEmail] = useState("");
   const [phone, setPhone] = useState("");
-  const [consent, setConsent] = useState(false);
+  const [consentInfo, setConsentInfo] = useState(false);
+  const [consentPromo, setConsentPromo] = useState(false);
   const [submitted, setSubmitted] = useState(false);
 
   const onPhone = (v: string) => {
     setPhone(v);
-    if (v.trim() === "") setConsent(false);
+    if (v.trim() === "") {
+      setConsentInfo(false);
+      setConsentPromo(false);
+    }
   };
 
   const onSubmit = () => {
     if (submitted) return;
+    if (!consentInfo || !consentPromo) return;
     const trackingPayload = {
       type: "external_form_submission" as const,
       timestamp: Date.now(),
@@ -215,9 +242,13 @@ export function useLeadForm() {
 
     postTrackingEvent(trackingPayload, {
       customFields: {
-        [TRACKING.consentFieldId]: {
-          label: "Mobile contact consent",
-          value: consent,
+        [TRACKING.consentInfoFieldId]: {
+          label: "Informational message consent",
+          value: consentInfo ? "Yes" : "No",
+        },
+        [TRACKING.consentPromoFieldId]: {
+          label: "Promotional message consent",
+          value: consentPromo ? "Yes" : "No",
         },
       },
     });
@@ -230,13 +261,15 @@ export function useLeadForm() {
     lastName,
     email,
     phone,
-    consent,
+    consentInfo,
+    consentPromo,
     submitted,
     setFirstName,
     setLastName,
     setEmail,
     onPhone,
-    setConsent,
+    setConsentInfo,
+    setConsentPromo,
     onSubmit,
   };
 }

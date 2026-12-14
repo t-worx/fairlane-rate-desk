@@ -29,7 +29,8 @@ export const TRACKING = {
   trackingId: "tk_bcd7c1c099fc436cb5e39e03e6cf328c",
   locationId: "E28h1tflLMsaoYSwRm6y",
   projectId: "1796773444259900705",
-  consentFieldId: "nCPx68rvidxSH7Lu4tb8",
+  consentInfoFieldId: "ZNuYZrRpsfdi62EO4heU",
+  consentPromoFieldId: "ggqhBQYxvQyxYMsLrmWw",
 } as const;
 
 export type Tone = "default" | "navy" | "gold";

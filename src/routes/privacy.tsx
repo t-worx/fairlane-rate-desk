@@ -74,13 +74,21 @@ function PrivacyPolicy() {
 
       <LegalSection title="Phone contact &amp; consent">
         <p>
-          If you provide your mobile phone number and check the consent box on the sign-up form,
-          Fairlane Financial Corporation and its agents may contact you at the number you provided,
-          including by automated dialing, prerecorded or artificial voice (including AI-generated
-          voice), text message, and voicemail. Consent is not a condition of contracting or of
-          receiving rate alerts. Message frequency varies. Message and data rates may apply. Reply
-          STOP to opt out, HELP for help.
+          If you provide your mobile phone number and check both consent boxes on the sign-up form,
+          Fairlane Financial Corporation may contact you at the number you provided.
         </p>
+        <p>
+          The first box covers non-marketing messages: inquiry responses, informational follow-ups,
+          and service-related confirmations. Message frequency varies, up to 4 messages per month.
+          Message &amp; data rates may apply. Text HELP for assistance. Reply STOP to opt out.
+        </p>
+        <p>
+          The second box covers promotional notifications: annuity product updates, annuity
+          marketing information, and industry education content. Message frequency varies, up to 4
+          messages per month. Message &amp; data rates may apply. Text HELP for assistance. Reply
+          STOP to opt out.
+        </p>
+        <p>Consent is not a condition of contracting with Fairlane.</p>
       </LegalSection>
 
       <LegalSection title="Who we share information with">
