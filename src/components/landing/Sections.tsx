@@ -17,6 +17,7 @@ import {
   CARRIERS_A_MINUS,
   CARRIERS_B_PLUS_PLUS,
   CARRIERS_B_PLUS,
+  CARRIERS_B,
   CARRIERS_B_MINUS,
   CONTRACT_ITEMS,
 } from "./data";
@@ -297,6 +298,7 @@ export function CarrierRatings() {
           <RatingBlock grade="A−" label="Excellent" carriers={CARRIERS_A_MINUS} />
           <RatingBlock grade="B++" label="Good" carriers={CARRIERS_B_PLUS_PLUS} />
           <RatingBlock grade="B+" label="Good" carriers={CARRIERS_B_PLUS} />
+          <RatingBlock grade="B" label="Fair" carriers={CARRIERS_B} />
           <RatingBlock grade="B−" label="Fair" carriers={CARRIERS_B_MINUS} />
         </div>
         <p className="mt-8 text-[12px] leading-relaxed text-muted-foreground">

@@ -12,6 +12,7 @@ export const CARRIERS_A_MINUS = [
 ];
 export const CARRIERS_B_PLUS_PLUS = ["American Gulf", "EquiTrust", "Nassau Life"];
 export const CARRIERS_B_PLUS = ["Wichita National"];
+export const CARRIERS_B = ["SILAC"];
 export const CARRIERS_B_MINUS = ["Mountain Life"];
 
 export const CONTRACT_ITEMS = [
